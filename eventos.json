@@ -1,0 +1,27 @@
+[
+    {
+        "id": 1,
+        "nome": "Daytona 500",
+        "data": "2025-01-25"
+    },
+    {
+        "id": 2,
+        "nome": "24 Horas de Le Mans",
+        "data": "2025-06-14"
+    },
+    {
+        "id": 3,
+        "nome": "Encontro Brasileiro de Autos Antigos de Águas de Lindóia",
+        "data": "2025-06-19"
+    },
+    {
+        "id": 4,
+        "nome": "Goodwood Festival of Speed",
+        "data": "2025-07-10"
+    },
+    {
+        "id": 5,
+        "nome": "Brasil Game Show",
+        "data": "2025-10-09"
+    }
+]

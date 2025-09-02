@@ -5,19 +5,20 @@ const app = express();
 const PORT = 8081;
 const fs = require("fs");
 
-app.get("/usuarios", (req, res) => {
+app.get("/eventos", (req, res) => {
     try {
-        const { usuarioNome } = req.query;
-        //const {usuarioNome} = req.query: nomeei como usuario, sem o S, para mostrar o nome dos usuarios do "usuarios.json"
-        const data = fs.readFileSync("./usuarios.json", "utf-8")
-        let usuarios = JSON.parse(data);
-        if (usuarioNome) {
+        const { eventosData } = req.query;
+        //const {eventosData} = req.query: constante para filtrar a data dos eventos com base na necessidade do cliente.
+        const data = fs.readFileSync("./eventos.json", "utf-8")
+        let eventos = JSON.parse(data);
+        
+        if (eventosData) {
 
-            usuarios = usuarios.filter(
-                usuario => usuario.nome.toLowerCase().includes(usuarioNome.toLowerCase()));
+            eventos = eventos.filter(
+                evento => evento.data.toLowerCase().includes(eventosData.toLowerCase()));
 
         }
-        res.status(200).json(usuarios);
+        res.status(200).json(eventos);
 
     } catch (error) {
         console.error("Erro ao ler o arquivo JSON");
