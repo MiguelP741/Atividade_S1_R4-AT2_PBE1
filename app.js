@@ -5,20 +5,35 @@ const app = express();
 const PORT = 8081;
 const fs = require("fs");
 
-app.get("/eventos", (req, res) => {
+app.get("/livros", (req, res) => {
     try {
-        const { eventosData } = req.query;
-        //const {eventosData} = req.query: constante para filtrar a data dos eventos com base na necessidade do cliente.
-        const data = fs.readFileSync("./eventos.json", "utf-8")
-        let eventos = JSON.parse(data);
+        const { livroTitulo } = req.query;
+        //const {eventosData} = req.query: constante para filtrar o título dos livros.
+        const { livroAutor } = req.query;
+        //const {eventosData} = req.query: constante para filtrar o autor dos livros.
+        const { livroAno } = req.query;
+        //const {eventosData} = req.query: constante para filtrar o ano dos livros.
+        const data = fs.readFileSync("./livros.json", "utf-8")
+        let livros = JSON.parse(data);
         
-        if (eventosData) {
+        if (livroTitulo) {
 
-            eventos = eventos.filter(
-                evento => evento.data.toLowerCase().includes(eventosData.toLowerCase()));
+            livros = livros.filter(
+                livro => livro.titulo.toLowerCase().includes(livroTitulo.toLowerCase()));
 
         }
-        res.status(200).json(eventos);
+        if (livroAutor) {
+
+            livros = livros.filter(
+                livro => livro.autor.toLowerCase().includes(livroAutor.toLowerCase()));
+
+        }
+        if(livroAno){
+
+            livros = livros.filter(
+                livro => livro.ano==parseFloat(livroAno));
+        }
+        res.status(200).json(livros);
 
     } catch (error) {
         console.error("Erro ao ler o arquivo JSON");

@@ -1,0 +1,32 @@
+[
+    {
+        "id": 1,
+        "titulo": "Ayrton Senna: uma Lenda a Toda Velocidade",
+        "autor": "Christopher Hilton",
+        "ano": 2009
+    },
+    {
+        "id": 2,
+        "titulo": "Porsche 911: 50 Years",
+        "autor": "Randy Leffingwell",
+        "ano": 2013
+    },
+    {
+        "id": 3,
+        "titulo": "Libertadores - Paixão Que Nos Une",
+        "autor": "Nicholas Vital",
+        "ano": 2009
+    },
+    {
+        "id": 4,
+        "titulo": "Sonic IDW",
+        "autor": "Ian Flynn",
+        "ano": 2021
+    },
+    {
+        "id": 5,
+        "titulo": "Em chamas (Jogos Vorazes Livro 2)",
+        "autor": "Suzanne Collins",
+        "ano": 2013
+    }
+]
