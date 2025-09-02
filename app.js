@@ -29,12 +29,3 @@ app.get("/eventos", (req, res) => {
 app.listen(PORT, () => {
     console.log(`Servidor rodando em HTTP://localhost:${PORT}`);
 });
-
-//const {usuaioNome} = req.query;
-//const {usuarioNome} = req.query: nomeei como usuario, sem o S, para mostrar o nome dos usuarios do "usuarios.json"
-// if(usuarioNome){
-
-//     usuarios = usuarios.filter(
-//         usuarios => usuarios.nome.toLowerCase().includes(usuarioNome.toLowerCase()));
-
-// }
